@@ -1,0 +1,1 @@
+import{aO as t}from"./index-312765c1.js";import{k as n,ai as a,c,_ as r,s as i,N as p,Y as m}from"./vue-bd7de8c2.js";const f=n({__name:"index",props:{icon:{}},setup(l){const s=a(),e=c(()=>({class:s.class||"",style:s.style||"width: 1em, height: 1em"}));return(o,_)=>(m(),r(p(t),i({icon:o.icon},e.value),null,16,["icon"]))}});export{f as _};
